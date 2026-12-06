@@ -1,0 +1,41 @@
+{
+  "title": "Capstone Challenge: Secure the Vault",
+  "description": "Final Challenge: A cumulative, no-hints practical test combining navigation, permissions, ownership, search/grep/find, pipes & redirection, variables, links, and shell scripting from every prior session. Verified by IITM Jarvis Linux Club.",
+  "difficulty": "Advanced",
+  "time": "45 minutes",
+  "details": {
+    "steps": [
+      {
+        "title": "Welcome & Club Authentication",
+        "text": "step1.md",
+        "verify": "step1-verify.sh"
+      },
+      {
+        "title": "Challenge 1: Lock Down the Vault",
+        "text": "step2.md",
+        "verify": "step2-verify.sh"
+      },
+      {
+        "title": "Challenge 2: Trace the Intrusion",
+        "text": "step3.md",
+        "verify": "step3-verify.sh"
+      },
+      {
+        "title": "Challenge 3: Automate the Response",
+        "text": "step4.md",
+        "verify": "step4-verify.sh"
+      }
+    ],
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
