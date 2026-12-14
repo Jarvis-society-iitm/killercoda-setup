@@ -1,0 +1,18 @@
+{
+  "title": "Week 6: Text Processing with AWK",
+  "description": "Session I: Master AWK structure (pattern { action }), fields ($0, $1, NF, NR), -F/OFS, floating-point math, BEGIN/END, regex (~), printf formatting, associative arrays, and -v. Verified by IITM Jarvis Linux Club.",
+  "difficulty": "Beginner",
+  "time": "35 minutes",
+  "details": {
+    "steps": [
+      { "title": "Welcome & Club Authentication", "text": "step1.md", "verify": "step1-verify.sh" },
+      { "title": "Task 1: AWK Fields, Separators (-F, OFS) & Custom Output", "text": "step2.md", "verify": "step2-verify.sh" },
+      { "title": "Task 2: Arithmetic, BEGIN/END & Pattern Filtering", "text": "step3.md", "verify": "step3-verify.sh" },
+      { "title": "Task 3: printf, Associative Arrays & -v Variables", "text": "step4.md", "verify": "step4-verify.sh" }
+    ],
+    "intro": { "text": "intro.md", "background": "background.sh", "foreground": "foreground.sh" },
+    "finish": { "text": "finish.md" },
+    "assets": { "host01": [{ "file": "club-cli.c", "target": "/tmp/", "chmod": "600" }] }
+  },
+  "backend": { "imageid": "ubuntu" }
+}

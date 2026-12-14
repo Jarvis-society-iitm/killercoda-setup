@@ -1,0 +1,18 @@
+{
+  "title": "Week 6: AWK, sed & Advanced Pipelines",
+  "description": "Session II: Master sed substitution, flags (g, 2, I, p), custom delimiters, & and capture groups (-E), line deletion/insertion, safe in-place editing (-i.bak), and multi-stage log pipelines. Verified by IITM Jarvis Linux Club.",
+  "difficulty": "Beginner",
+  "time": "35 minutes",
+  "details": {
+    "steps": [
+      { "title": "Welcome & Club Authentication", "text": "step1.md", "verify": "step1-verify.sh" },
+      { "title": "Task 1: sed Substitution, Delimiters & Capture Groups", "text": "step2.md", "verify": "step2-verify.sh" },
+      { "title": "Task 2: Line Deletion, Addresses & Safe In-Place (-i.bak)", "text": "step3.md", "verify": "step3-verify.sh" },
+      { "title": "Task 3: Advanced Log Bandwidth Pipeline (grep + awk + sort + sed)", "text": "step4.md", "verify": "step4-verify.sh" }
+    ],
+    "intro": { "text": "intro.md", "background": "background.sh", "foreground": "foreground.sh" },
+    "finish": { "text": "finish.md" },
+    "assets": { "host01": [{ "file": "club-cli.c", "target": "/tmp/", "chmod": "600" }] }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
